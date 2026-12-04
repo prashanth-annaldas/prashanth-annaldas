@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./assets/assets/burning-lamp-hangs-dark-blurred-background-space-text_169016-62731.avif"
+    src="./assets/github_banner.png"
     width="100%"
     alt="Prashanth Annaldas | Full Stack Developer | @prashanth-annaldas"
   />
