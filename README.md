@@ -1,5 +1,3 @@
-# Hey there! 👋 I'm Prashanth Annaldas
-
 <p align="center">
   <img
     src="./assets/Gemini_Generated_Image_kur4idkur4idkur4.png"
