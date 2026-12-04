@@ -94,7 +94,7 @@
 ## 🏆 Achievements
 
 - 🥇 Smart India Hackathon 2026 – Team Maverick.
-- ⭐ Selected among the Top 45 teams in the internal evaluation (170+ teams).
+- ⭐ Selected among the Top 25 teams in the internal evaluation (170+ teams).
 - 💯 Completed a 100-day LeetCode streak.
 - 💻 Actively practicing competitive programming and problem solving.
 
@@ -116,7 +116,11 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=prashanth-annaldas&theme=tokyo-night&hide_border=true&area=true" />
+  <img
+    width="95%"
+    src="https://ghchart.rshah.org/60A5FA/prashanth-annaldas"
+    alt="GitHub Contribution Chart"
+  />
 </p>
 
 ---
