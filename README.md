@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./assets/Gemini_Generated_Image_kur4idkur4idkur4.png"
+    src="./assets/assets/burning-lamp-hangs-dark-blurred-background-space-text_169016-62731.avif"
     width="100%"
     alt="Prashanth Annaldas | Full Stack Developer | @prashanth-annaldas"
   />
