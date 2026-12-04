@@ -106,7 +106,11 @@
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=prashanth-annaldas&theme=tokyo-night&hide_border=true&area=true" />
+  <img
+    width="95%"
+    src="https://ghchart.rshah.org/60A5FA/prashanth-annaldas"
+    alt="GitHub Contribution Chart"
+  />
 </p>
 
 ---
