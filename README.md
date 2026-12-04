@@ -38,31 +38,9 @@
 
 ## 🧰 Tech Stack & Tools
 
-### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,java,python,js" />
-</p>
-
-### Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,redux,vite" />
-</p>
-
-### Backend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs,fastapi" />
-</p>
-
-### Databases & Technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,elasticsearch" />
-</p>
-
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux" />
-</p>
-
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,js,react,redux,vite,spring,fastapi,postgres,mysql,redis,elasticsearch,git,github,docker,postman,vscode,linux" />
+</p
 ---
 
 ## 🚀 Featured Projects
