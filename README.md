@@ -1,6 +1,16 @@
 # Hey there! 👋 I'm Prashanth Annaldas
 
 <p align="center">
+  <img
+    src="./assets/github-banner.png"
+    width="100%"
+    alt="Prashanth Annaldas | Full Stack Developer | @prashanth-annaldas"
+  />
+</p>
+
+<br/>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=Backend+Developer;Full+Stack+Developer;Java+%7C+Spring+Boot+Developer;C%2B%2B+DSA+Problem+Solver;Building+Real-World+Applications" alt="Typing SVG" />
 </p>
 
