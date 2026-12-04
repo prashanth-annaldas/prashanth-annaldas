@@ -84,7 +84,7 @@
 ## 🏆 Achievements
 
 - 🥇 Smart India Hackathon 2026 – Team Maverick.
-- ⭐ Selected among the Top 45 teams in the internal evaluation (170+ teams).
+- ⭐ Selected among the Top 25 teams in the internal evaluation (170+ teams).
 - 💯 Completed a 100-day LeetCode streak.
 - 💻 Actively practicing competitive programming and problem solving.
 
