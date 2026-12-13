@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="./assets/github_banner.png"
+    src="./assets/Gemini_Generated_Image_drfraldrfraldrfr.png"
     width="100%"
     alt="Prashanth Annaldas | Full Stack Developer | @prashanth-annaldas"
   />
