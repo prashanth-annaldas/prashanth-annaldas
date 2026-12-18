@@ -1,13 +1,3 @@
-<p align="center">
-  <img
-    src="./assets/Gemini_Generated_Image_drfraldrfraldrfr.png"
-    width="100%"
-    alt="Prashanth Annaldas | Full Stack Developer | @prashanth-annaldas"
-  />
-</p>
-
-<br/>
-
 <h1 align="center">
   Hey there, I'm <span style="color:#EF93C4;">Prashanth</span>
 </h1>
